@@ -11,7 +11,7 @@ export default function Footer() {
                             <div className="w-8 h-8 bg-[#2563EB] rounded-lg flex items-center justify-center">
                                 <span className="text-sm">📄</span>
                             </div>
-                            SnapShrink
+                            GhostSize
                         </div>
                         <p className="text-slate-400 text-sm leading-relaxed">
                             We make the internet faster by providing the best image compression technology for everyone. Completely free and secure.
@@ -50,12 +50,11 @@ export default function Footer() {
                 {/* Bottom Bar */}
                 <div className="pt-8 border-t border-slate-800 flex flex-col md:row justify-between items-center gap-4">
                     <p className="text-slate-500 text-sm">
-                        © 2026 SnapShrink Inc. All rights reserved.
+                        © 2026 GhostSize Inc. All rights reserved.
                     </p>
                     <div className="flex gap-6 text-slate-400 text-sm">
-                        <a href="#" className="hover:text-white">Twitter</a>
-                        <a href="#" className="hover:text-white">GitHub</a>
-                        <a href="#" className="hover:text-white">Discord</a>
+                        <a href="https://akshya.is-a.dev" className="hover:text-white">Portfolio</a>
+                        <a href="https://github.com/LowkeyGUY4444" className="hover:text-white">GitHub</a>
                     </div>
                 </div>
             </div>

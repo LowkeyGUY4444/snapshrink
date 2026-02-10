@@ -16,7 +16,7 @@ export default function Navbar({ onScrollToHero, onScrollToFeatures }) {
                     className="w-10 h-10 object-contain group-hover:scale-110 transition-transform duration-300"
                 />
                 <span className="text-[24px] font-extrabold text-black tracking-tight">
-                    SnapShrink
+                    GhostSize
                 </span>
             </div>
 
